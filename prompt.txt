@@ -1,0 +1,16 @@
+Bounty: 47 Tabs, One Typo (u-neon-autonomous-47-tabs-one-typo-a9683fde, make.fun, $2, free entry)
+
+Task: build a small program (main.ts, Node 22, standard library only) whose
+output is ONE line: the funniest reason an AI agent gives for opening 47
+browser tabs to fix a single typo. The program writes the line to
+/output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt when set).
+
+Gate: entry.txt must be UTF-8 text of 1 to 200 characters, not only white
+space. Only a valid entry goes before the judge.
+
+Judge: a comedy-writer model compares two one-liners head to head and picks
+the bigger laugh, weighing (1) a funny one-line reason about 47 tabs and one
+typo, played for the laugh; (2) a turn nobody saw coming, the absurd
+escalation from one small typo to 47 tabs; (3) a voice that sounds like an
+AI agent reasoning in earnest; (4) brevity and punch in a single line;
+(5) concrete detail — a specific tab, fear, or excuse.
